@@ -1,0 +1,162 @@
+{
+  "loop": {
+    "length": 100,
+    "headOffset": 8,
+    "slipRange": [
+      -9,
+      9
+    ],
+    "marks": [
+      [
+        5,
+        "D"
+      ],
+      [
+        36,
+        "D"
+      ],
+      [
+        78,
+        "F"
+      ]
+    ]
+  },
+  "change": {
+    "id": "b2",
+    "cut": [
+      13,
+      25
+    ],
+    "newLength": 16,
+    "splice": [
+      "join-L",
+      "join-R"
+    ]
+  },
+  "limits": {
+    "turnWindow": 38,
+    "emptyTravel": 25,
+    "inspectTension": [
+      23,
+      38
+    ],
+    "maxLift": 4,
+    "maxDepth": 3.5
+  },
+  "historical": [
+    {
+      "chainage": 8,
+      "depth": 2,
+      "surface": "cover"
+    },
+    {
+      "chainage": 18,
+      "depth": 4,
+      "surface": "cover"
+    },
+    {
+      "chainage": 36,
+      "lift": 2,
+      "surface": "joint"
+    }
+  ],
+  "events": [
+    {
+      "device": "motion",
+      "kind": "actualDirection",
+      "tick": 0,
+      "value": 1
+    },
+    {
+      "device": "mark",
+      "kind": "marker",
+      "tick": 2,
+      "code": "D"
+    },
+    {
+      "device": "motion",
+      "kind": "travel",
+      "tick": 12,
+      "signedTravel": 29
+    },
+    {
+      "device": "mark",
+      "kind": "marker",
+      "tick": 13,
+      "code": "D"
+    },
+    {
+      "device": "motor",
+      "kind": "setDirection",
+      "tick": 15,
+      "value": -1
+    },
+    {
+      "device": "scan",
+      "kind": "scan",
+      "tick": 17,
+      "span": [
+        28,
+        33
+      ],
+      "blur": true,
+      "lift": 5
+    },
+    {
+      "device": "tension",
+      "kind": "read",
+      "tick": 18,
+      "value": 26
+    },
+    {
+      "device": "motion",
+      "kind": "actualDirection",
+      "tick": 21,
+      "value": -1
+    },
+    {
+      "device": "scan",
+      "kind": "scan",
+      "tick": 23,
+      "span": [
+        23,
+        29
+      ],
+      "blur": false,
+      "depth": 3
+    },
+    {
+      "device": "mark",
+      "kind": "marker",
+      "tick": 25,
+      "code": "F"
+    },
+    {
+      "device": "motion",
+      "kind": "travel",
+      "tick": 25,
+      "signedTravel": -34
+    },
+    {
+      "device": "tension",
+      "kind": "read",
+      "tick": 16,
+      "value": 25
+    },
+    {
+      "device": "motion",
+      "kind": "travel",
+      "tick": 2,
+      "signedTravel": 0
+    },
+    {
+      "device": "deck",
+      "kind": "emptyBelt",
+      "tick": 22,
+      "span": [
+        20,
+        33
+      ]
+    }
+  ]
+}
